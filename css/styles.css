@@ -71,7 +71,7 @@ a {
   .cursor { display: none; }
 }
 
-.work-page .page-frame {
+:is(.work-page, .contact-page) .page-frame {
   width: 100%;
   margin-inline: auto;
   padding-inline: 1.5rem;
@@ -110,7 +110,7 @@ a {
 .work-year { flex-shrink: 0; }
 
 @media (min-width: 768px) {
-  .work-page .page-frame { padding-inline: 3rem; }
+  :is(.work-page, .contact-page) .page-frame { padding-inline: 3rem; }
   .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -187,7 +187,7 @@ hr {
 /* }  */
 
 nav,
-.work-page .page-frame,
+:is(.work-page, .contact-page) .page-frame,
 .hero-desktop {
   max-width: 1200px;
 }
@@ -690,4 +690,32 @@ a .link-underline-opacity-100-hover {
   .back-to-work span { transition: none; }
   .back-to-work:hover span,
   .back-to-work:focus-visible span { transform: none; }
+}
+
+.contact-page .cursor { background-color: rgba(221, 226, 255, .8); }
+.contact-page .inner { background-color: rgba(40, 41, 45, .7); }
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3rem);
+}
+
+.contact-info a { overflow-wrap: anywhere; }
+.contact-form :is(input, textarea) { max-width: calc(100% - 1rem); }
+
+.contact-actions {
+  display: grid;
+  align-items: center;
+  justify-items: end;
+}
+
+.contact-actions > * { grid-area: 1 / 1; }
+.contact-actions .btn-contact { position: relative; }
+.contact-footer { display: flex; justify-content: space-between; gap: 1rem; }
+
+@media (min-width: 992px) {
+  .contact-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .contact-form { grid-row: 1; grid-column: 1; }
+  .contact-info { grid-row: 1; grid-column: 2; }
 }

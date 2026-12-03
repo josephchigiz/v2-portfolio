@@ -31,45 +31,17 @@
 			href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
 		/>
 	</head>
-	<body style="background-color: #1c1d20">
-    <style>
-    .cursor {
-  width: 35px;
-  height: 35px;
-  background-color: rgba(221, 226, 255, 0.8);
-  border-radius: 50%;
-  position: absolute;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transition:
-    width 0.3s ease,
-    height 0.3s ease-out;
-}
+	<body class="contact-page" style="background-color: #1c1d20">
 
-.inner {
-  width: 0px;
-  height: 0px;
-  background-color: rgba(40, 41, 45, 0.7);
-  border-radius: 50%;
-  position: absolute;
-  pointer-events: none;
-  transition:
-    width 0.3s ease,
-    height 0.3s ease-out;
-}
-    </style>
 <div class="cursor" id="cursor">
       <div class="inner" id="inner">
       </div>
     </div>
 		<header>
 			<nav
-				class="navbar navbar-expand-md px-md-5 pt-lg-4 px-3 pt-3 mx-lg-auto"
+				class="navbar navbar-expand-md page-frame pt-lg-4 pt-3"
 			>
-				<div class="container-fluid">
+				<div class="container-fluid px-0">
 					<div class="logo-custom fs-5" href="index.html">
 						<a
 							class="link-underline link-underline-opacity-0 logo-custom text-white"
@@ -218,9 +190,9 @@
 			</nav>
 		</header>
 
-		<section id="contact" class=" pt-5">
-			<div class="container">
-				<div class="mt-5 col-11 mx-auto d-md-none">
+		<section id="contact" class="page-frame pt-5">
+			<div>
+				<div class="mt-5 d-md-none">
 					<div class="profile-pic mt-4 align-items-end">
 						<img src="assets/profile.webp" alt="profile pic" style="width: 40px; height: auto;"/>
 						<p class="p-br2 mb-0">"Let's Work</p>
@@ -228,31 +200,31 @@
 					<p class="p-br2 ps-2">Together..."</p>
 				</div>
 
-				<div class="mt-5 col-11 col-md-12 mx-auto d-none d-md-flex">
+				<div class="mt-5 d-none d-md-flex">
 					<div class="profile-pic mt-4">
 						<!-- <img src="assets/profile.png" alt="" class="" style="width: 40px; height: auto;"/> -->
 						<p class="display-2 text-light mb-0 mb-lg-5 pb-md-5 lets-work-together">"Let's Work Together..."</p>
 					</div>
 				</div>
 				
-        <div class="container row mx-auto">
-          <div class="col-11 col-lg-4 mx-auto my-5 my-lg-0 order-lg-last">
-						<div class="col-md-12 ms-lg-5 fw-medium mb-2 col-6 ps-lg-0" style="font-size: 12px; color: #575555;">CONTACT DETAILS:</div>
+        <div class="contact-layout">
+          <div class="contact-info my-5 my-lg-0">
+						<div class="fw-medium mb-2" style="font-size: 12px; color: #575555;">CONTACT DETAILS:</div>
 						<div class="col-lg-12">
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="mailto:ochegoatwork@gmail.com" style="font-size: 15px;">ochegoatwork@gmail.com</a></div>
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="tel:+254729758465" style="font-size: 15px;">+254729758465</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="mailto:ochegoatwork@gmail.com" style="font-size: 15px;">ochegoatwork@gmail.com</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="tel:+254729758465" style="font-size: 15px;">+254729758465</a></div>
 						</div>
 
-						<div class="d-none d-lg-block col-md-12 ms-lg-5 fw-medium mb-2 mt-4 col-6 ps-lg-0" style="font-size: 12px; color: #575555;">LET'S CONNECT:</div>
+						<div class="d-none d-lg-block fw-medium mb-2 mt-4" style="font-size: 12px; color: #575555;">LET'S CONNECT:</div>
 						<div class="col-lg-12 d-none d-lg-flex flex-column">
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://github.com/josephchigiz" style="font-size: 15px;"> <i class="fa fa-github"></i> Github</a></div>
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.linkedin.com/in/joseph-ochego" style="font-size: 15px;"> <i class="fa fa-linkedin"></i> LinkedIn</a></div>
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://x.com/i_am_ochego" style="font-size: 15px;"> <i class="fa fa-twitter"></i> Twitter</a></div>
-							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.instagram.com/joe__graphic/?next=/" style="font-size: 15px;"> <i class="fa fa-instagram"></i> Instagram</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="https://github.com/josephchigiz" style="font-size: 15px;"> <i class="fa fa-github"></i> Github</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.linkedin.com/in/joseph-ochego" style="font-size: 15px;"> <i class="fa fa-linkedin"></i> LinkedIn</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="https://x.com/i_am_ochego" style="font-size: 15px;"> <i class="fa fa-twitter"></i> Twitter</a></div>
+							<div class="mb-1"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.instagram.com/joe__graphic/?next=/" style="font-size: 15px;"> <i class="fa fa-instagram"></i> Instagram</a></div>
 						</div>
 					</div>
-					<div class="col-11 col-lg-8 mx-auto order-lg-first">
-						<form id="form" class="mb-3 col col-11">
+					<div class="contact-form">
+						<form id="form" class="mb-3">
 					    <hr class="mb-0" style="height: 1px; background-color: white; border: none;" />
 							<label
 								class="d-block ms-3 mt-5 form-label text-white"
@@ -306,16 +278,15 @@
 								class="ps-0 mt-2 form-control ms-3 mb-5 border-0 bg-transparent text-light textarea"
 								name="message" id="message"
 								rows="1"
-								id=""
 								placeholder="Hello Joe, I'd like us to work on..."
 							></textarea>
 						</form>
 					</div>
 				</div>
 
-				<div class="container col-11 d-block mx-auto contact-div mx-md-auto my-5 pb-5 text-white">
-					<hr class="col-11 col-lg-12 mx-auto my-lg-0 py-lg-0" style="background-color: white; border: none; height: 5px; " />
-					<button id="send_email" type="submit" form="form" class="rounded-circle offset-7 offset-md-7 offset-lg-8 fw-medium btn-contact wow animate__animated animate__fadeInLeft"
+				<div class="contact-actions my-5 text-white">
+					<hr class="w-100 m-0" style="background-color: white; border: none; height: 5px; " />
+					<button id="send_email" type="submit" form="form" class="rounded-circle fw-medium btn-contact wow animate__animated animate__fadeInLeft"
 					data-wow-duration="2s"
 						>
 							Send it <i class="fa fa-paper-plane"></i>
@@ -323,7 +294,7 @@
 				</div>
 			</div>
 
-			<div class="container mb-lg-5 mb-5 mt-5">
+			<div class="mb-lg-5 mb-5 mt-5">
 				<div class="col-12 py-5 row d-none">
 					<a
 						class="d-block col-10 mx-auto my-4 my-md-1 pe-md-0 col-md-3 me-md-3 ms-md-5 link-underline link-underline-opacity-0 text-white"
@@ -343,16 +314,16 @@
 			</div>
 
 			<div
-				class="container row mb-lg-0 pb-lg-5 justify-content-lg-between mx-auto mt-5"
+				class="mb-lg-0 pb-lg-5 mt-5"
 			>
 				<div class="mb-lg-0 col-12 pt-5 pb-4 col-lg-6 pb-lg-0 d-lg-none">
 					<p
-						class="mb-lg-0 offset-1 text-decoration-underline lets-connect mb-2"
+						class="mb-lg-0 text-decoration-underline lets-connect mb-2"
 					>
 						Let’s Connect:
 					</p>
 					<ul
-						class="list-group list-group-horizontal list-unstyled offset-1 text-white mb-lg-0"
+						class="list-group list-group-horizontal list-unstyled flex-wrap text-white mb-lg-0"
 					>
 						<li class="pe-3 fw-light">
 							<a
@@ -385,16 +356,16 @@
 					</ul>
 				</div>
 
-				<hr class="col-11 mx-auto my-2 py-0 d-lg-none" style="background-color: white; border: none; height: 1px;" />
+				<hr class="my-2 py-0 d-lg-none" style="background-color: white; border: none; height: 1px;" />
 
-				<div class="row footer pt-4 pt-lg-5 mt-lg-5 col-lg-12 mb-lg-0">
-					<p class="col col-7 text-white offset-1 offset-lg-0 col-lg-10 mb-lg-0">
+				<div class="contact-footer footer pt-4 pt-lg-5 mt-lg-5 mb-lg-0">
+					<p class="text-white mb-lg-0">
 						&copy; 2024 V2 OCHEGO
 					</p>
 					<a
 						href="#"
-						class="mb-lg-0 col col-4 col-lg-2 link-underline link-underline-opacity-0 fw-bold"
-						><p class="text-info fs-6 ps-5 mb-lg-0">&uarr; up</p></a
+						class="mb-lg-0 link-underline link-underline-opacity-0 fw-bold"
+						><p class="text-info fs-6 mb-lg-0">&uarr; up</p></a
 					>
 				</div>
 			</div>
