@@ -53,17 +53,17 @@
 			}
 		</style>
 	</head>
-	<body>
+	<body class="work-page">
 <div class="cursor" id="cursor">
-      <div class="inner" id="inner">
-      </div>
+      <div class="inner" id="inner"></div>
+      <span class="cursor-tooltip" aria-hidden="true">View details</span>
     </div>
 		<header>
 			<nav
-				class="navbar navbar-expand-md px-md-5 pt-lg-4 px-3 pt-3 mx-lg-auto"
+				class="navbar navbar-expand-md page-frame pt-lg-4 pt-3"
 			>
-				<div class="container-fluid">
-					<div class="logo-custom fs-5" href="index.html">
+				<div class="container-fluid px-0">
+					<div class="logo-custom fs-5">
 						<a
 							class="link-underline link-underline-opacity-0 logo-custom text-black"
 							href="index.html"
@@ -217,172 +217,134 @@
 			</nav>
 
 			<div
-				class="container d-none d-md-flex flex-column col-12 col mx-auto"
+				class="page-frame d-none d-md-flex flex-column"
 			>
-				<div class="col-11 display-3 fw-medium mt-md-5 pt-5 mx-auto">
+				<div class="display-3 fw-medium mt-md-5 pt-5">
 					"Crafting unique designs <br />
 					and products..."
 				</div>
-				<hr class="header-hr col-11 mx-auto" />
+				<hr class="header-hr" />
 			</div>
 
-			<div class="d-md-none container flex-column col-12 mx-auto">
-				<div class="display-4 fw-medium mt-5 mb-4 col-11 mx-auto">
+			<div class="d-md-none page-frame">
+				<div class="display-4 fw-medium mt-5 mb-4">
 					"Crafting unique designs and products..."
 				</div>
 			</div>
 
-			<div class="container mt-3 mt-md-4">
-				<div class="col-11 mx-auto">
-					<a class="btn-more-custom d-inline-block text-decoration-none" href="https://josephochego.netlify.app/">View full portfolio &rarr;</a>
-				</div>
+			<div class="page-frame mt-3 mt-md-4">
+				<a class="btn-more-custom d-inline-block text-decoration-none" href="https://josephochego.netlify.app/">View full portfolio &rarr;</a>
 			</div>
 
 			<section
 				id="work"
-				class="mb-5 projects row container mx-md-auto mt-md-5"
+				class="mb-5 projects page-frame work-grid mt-5"
 			>
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#black-friday" aria-label="View Black Friday">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/black-friday-cover.webp" alt="Black Friday 2026 poster: Microsoft Surface Pro" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Black Friday</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Retail Campaign &amp; Illustration</p>
-						<span class="col col-2">2026</span>
+				<a class="work-card" href="selected-work.html#black-friday" aria-label="View Black Friday">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/black-friday-cover.webp" alt="Black Friday 2026 poster: Microsoft Surface Pro" width="960" height="600" loading="lazy" />
 					</div>
-				</div>
-
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#kbcci-agribiz-expo" aria-label="View KBCCI at Kenya Agribiz Expo">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/kbcci-agribiz-expo-cover.webp" alt="Two KBCCI team members in branded tees" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">KBCCI at Kenya Agribiz Expo</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Event Graphics &amp; Merchandise</p>
-						<span class="col col-2">2026</span>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Black Friday</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Retail Campaign &amp; Illustration</p>
+						<span class="work-year">2026</span>
 					</div>
-				</div>
+				</a>
 
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#kiumbe-kipya" aria-label="View Kiumbe Kipya Live Recording">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/kiumbe-kipya-cover.webp" alt="Final poster, with event and partner details" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Kiumbe Kipya Live Recording</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Event Campaign Design</p>
-						<span class="col col-2">2026</span>
+				<a class="work-card" href="selected-work.html#kbcci-agribiz-expo" aria-label="View KBCCI at Kenya Agribiz Expo">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/kbcci-agribiz-expo-cover.webp" alt="Two KBCCI team members in branded tees" width="960" height="600" loading="lazy" />
 					</div>
-				</div>
-
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#kickstart-annual-report" aria-label="View Kickstart Annual Report">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/kickstart-annual-report-cover.webp" alt="Annual report 2025 cover" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">Kickstart Annual Report</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Editorial Design</p>
-						<span class="col col-2">2025</span>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">KBCCI at Kenya Agribiz Expo</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Event Graphics &amp; Merchandise</p>
+						<span class="work-year">2026</span>
 					</div>
-				</div>
+				</a>
 
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#close-the-gap-murals" aria-label="View Close the Gap Murals">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/close-the-gap-murals-cover.webp" alt="The finished container hub, front" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Close the Gap Murals</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Environmental Design</p>
+				<a class="work-card" href="selected-work.html#kiumbe-kipya" aria-label="View Kiumbe Kipya Live Recording">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/kiumbe-kipya-cover.webp" alt="Final poster, with event and partner details" width="960" height="600" loading="lazy" />
 					</div>
-				</div>
-
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="selected-work.html#neemani" aria-label="View Neemani / The Human Edge">
-						<div class="container-fluid text-center col col-12 mb-3">
-							<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/neemani-cover.webp" alt="Case study slide: one build, six human skills" width="960" height="600" loading="lazy" />
-						</div>
-					</a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">Neemani / The Human Edge</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">Product Design &amp; Case Study</p>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Kiumbe Kipya Live Recording</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Event Campaign Design</p>
+						<span class="work-year">2026</span>
 					</div>
-				</div>
+				</a>
 
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="https://barmao.netlify.app"
-						><div
-							class="container-fluid text-center col col-12 mb-3"
-						>
-							<img
-								class="col-12 wow animate__animated animate__fadeInLeft"
-								src="assets/barmao_portfolio_new.png"
-								alt=""
-							/></div
-					></a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft"
+				<a class="work-card" href="selected-work.html#kickstart-annual-report" aria-label="View Kickstart Annual Report">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/kickstart-annual-report-cover.webp" alt="Annual report 2025 cover" width="960" height="600" loading="lazy" />
+					</div>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">Kickstart Annual Report</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Editorial Design</p>
+						<span class="work-year">2025</span>
+					</div>
+				</a>
+
+				<a class="work-card" href="selected-work.html#close-the-gap-murals" aria-label="View Close the Gap Murals">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/close-the-gap-murals-cover.webp" alt="The finished container hub, front" width="960" height="600" loading="lazy" />
+					</div>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">Close the Gap Murals</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInLeft" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Environmental Design</p>
+					</div>
+				</a>
+
+				<a class="work-card" href="selected-work.html#neemani" aria-label="View Neemani / The Human Edge">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/neemani-cover.webp" alt="Case study slide: one build, six human skills" width="960" height="600" loading="lazy" />
+					</div>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms">Neemani / The Human Edge</p>
+					<hr class="mt-1 wow animate__animated animate__fadeInRight" data-wow-delay="300ms" />
+					<div class="work-meta wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
+						<p class="fw-light p2-projects">Product Design &amp; Case Study</p>
+					</div>
+				</a>
+
+				<a class="work-card" href="https://barmao.netlify.app">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 wow animate__animated animate__fadeInLeft" src="assets/barmao_portfolio_new.png" alt="" />
+					</div>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms">
 						Barmao's Portfolio
 					</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft"
+					<hr class="mt-1 wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft"
+					<div class="work-meta wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">
+						<p class="fw-light p2-projects">
 							Web Portfolio Project
 						</p>
-						<span class="col col-2">2025</span>
+						<span class="work-year">2025</span>
 					</div>
-				</div>
+				</a>
 
-				<div class="container mt-5 mb-5 col-md-5 col-11">
-					<a href="https://thejoernal.netlify.app"
-						><div
-							class="container-fluid text-center col col-12 mb-3"
-						>
-							<img
-								class="col-12 wow animate__animated animate__fadeInLeft"
-								src="assets/thejoernal_new.png"
-								alt=""
-							/></div
-					></a>
-					<p class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft"
+				<a class="work-card" href="https://thejoernal.netlify.app">
+					<div class="work-thumbnail mb-3">
+						<img class="col-12 wow animate__animated animate__fadeInLeft" src="assets/thejoernal_new.png" alt="" />
+					</div>
+					<p class="p1-projects mb-1 wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms">theJoernal Blog</p>
-					<hr class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft"
+					<hr class="mt-1 wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms" />
-					<div class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft"
+					<div class="work-meta wow animate__animated animate__fadeInLeft"
 					data-wow-delay="300ms">
-						<p class="col col-8 fw-light p2-projects">
+						<p class="fw-light p2-projects">
 							Hugo Site Development
 						</p>
-						<span class="col col-2">2024</span>
+						<span class="work-year">2024</span>
 					</div>
-				</div>
-
-				
-
-				<!-- <div class="col-12 text-center d-none">
-					<a href="work-page.html"
-						><button class="btn-more-custom">
-							More Work &rarr;
-						</button></a
-					>
-				</div> -->
+				</a>
 			</section>
 
 			<!-- <div class="col-12 text-center my-5 pb-5 d-none d-lg-block">
@@ -395,7 +357,7 @@
 		</header>
 
 		<section id="contact" class="contact pt-2 pt-lg-5 mt-5 col-12 mx-auto">
-			<div class="container mt-5">
+			<div class="page-frame mt-5">
 				<div
 					class="profile-pic mt-4 align-items-center pb-3 col-11 mx-auto d-none d-lg-flex"
 				>

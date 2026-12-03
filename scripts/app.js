@@ -1,62 +1,66 @@
-// cursor
 const cursor = document.getElementById("cursor");
-const inner = document.getElementById("inner");
+const pointer = matchMedia("(hover: hover) and (pointer: fine)");
 
-let mouseX = 0,
-  mouseY = 0;
-let cursorX = 0,
-  cursorY = 0;
+if (cursor) {
+  const tooltip = cursor.querySelector(".cursor-tooltip");
+  let x = 0;
+  let y = 0;
+  let cursorX = 0;
+  let cursorY = 0;
+  let frame = 0;
 
-document.addEventListener("mousemove", (e) => {
-  mouseX = e.pageX;
-  mouseY = e.pageY;
-});
+  function updateHover(target) {
+    const active = Boolean(target?.closest("a, i, .ham-menu, .logo-img"));
+    const overWork = Boolean(tooltip && target?.closest(".work-card"));
+    cursor.classList.toggle("cursor-active", active);
+    cursor.classList.toggle("cursor-over-work", overWork);
+    if (overWork) {
+      cursor.classList.toggle("cursor-tooltip-left", x + tooltip.offsetWidth + 32 > document.documentElement.clientWidth);
+      cursor.classList.toggle("cursor-tooltip-above", y + tooltip.offsetHeight + 24 > innerHeight);
+    }
+  }
 
-function animate() {
-  cursorX += (mouseX - cursorX) * 0.1;
-  cursorY += (mouseY - cursorY) * 0.1;
+  function draw() {
+    cursorX += (x - cursorX) * 0.2;
+    cursorY += (y - cursorY) * 0.2;
+    const moving = Math.abs(x - cursorX) + Math.abs(y - cursorY) > 0.5;
+    cursor.style.left = `${moving ? cursorX : x}px`;
+    cursor.style.top = `${moving ? cursorY : y}px`;
+    frame = moving ? requestAnimationFrame(draw) : 0;
+  }
 
-  cursor.style.left = cursorX + "px";
-  cursor.style.top = cursorY + "px";
+  document.addEventListener("pointermove", (event) => {
+    if (!pointer.matches || event.pointerType === "touch") return;
+    x = event.clientX;
+    y = event.clientY;
+    if (!cursor.classList.contains("cursor-visible")) {
+      cursorX = x;
+      cursorY = y;
+      cursor.classList.add("cursor-visible");
+    }
+    updateHover(event.target);
+    if (!frame) frame = requestAnimationFrame(draw);
+  }, { passive: true });
 
-  requestAnimationFrame(animate);
+  document.addEventListener("scroll", () => {
+    if (cursor.classList.contains("cursor-visible")) updateHover(document.elementFromPoint(x, y));
+  }, { passive: true });
+
+  function hideCursor() {
+    cursor.classList.remove("cursor-visible", "cursor-active", "cursor-over-work");
+    cancelAnimationFrame(frame);
+    frame = 0;
+  }
+
+  document.documentElement.addEventListener("pointerleave", hideCursor);
+  window.addEventListener("blur", hideCursor);
+  pointer.addEventListener("change", hideCursor);
 }
-
-animate();
-
-// center circle on link hover
-document.addEventListener("mouseover", (e) => {
-  if (
-    e.target.tagName === "A" ||
-    e.target.tagName === "I" ||
-    e.target.className === "ham-menu" ||
-    e.target.className === "logo-img"
-  ) {
-    cursor.style.height = "45px";
-    cursor.style.width = "45px";
-    inner.style.height = "35px";
-    inner.style.width = "35px";
-  }
-});
-
-document.addEventListener("mouseout", (e) => {
-  if (
-    e.target.tagName === "A" ||
-    e.target.tagName === "I" ||
-    e.target.className === "ham-menu" ||
-    e.target.className === "logo-img"
-  ) {
-    cursor.style.height = "35px";
-    cursor.style.width = "35px";
-    inner.style.height = "0px";
-    inner.style.width = "0px";
-  }
-});
 
 //! Email.js
 const btn = document.getElementById("send_email");
 
-document.getElementById("form").addEventListener("submit", function (event) {
+document.getElementById("form")?.addEventListener("submit", function (event) {
   event.preventDefault();
 
   btn.value = "Sending...";

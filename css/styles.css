@@ -19,7 +19,9 @@ a {
   height: 35px;
   background-color: rgba(0, 20, 25, 0.8);
   border-radius: 50%;
-  position: absolute;
+  position: fixed;
+  z-index: 1090;
+  visibility: hidden;
   transform: translate(-50%, -50%);
   pointer-events: none;
   display: flex;
@@ -40,6 +42,76 @@ a {
   transition:
     width 0.3s ease,
     height 0.3s ease-out;
+}
+
+.cursor-visible { visibility: visible; }
+.cursor-active { width: 45px; height: 45px; }
+.cursor-active .inner { width: 35px; height: 35px; }
+
+.cursor-tooltip {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: calc(100% + 6px);
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  background: #fef3f3;
+  color: #414141;
+  font-size: .8rem;
+  white-space: nowrap;
+}
+
+.cursor-over-work .cursor-tooltip { display: block; }
+.cursor-tooltip-left .cursor-tooltip { left: auto; right: calc(100% + 6px); }
+.cursor-tooltip-above .cursor-tooltip { top: auto; bottom: 100%; }
+
+@media (hover: none), (pointer: coarse) {
+  a { cursor: auto; }
+  .cursor { display: none; }
+}
+
+.work-page .page-frame {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+.work-grid {
+  overflow-x: clip;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem;
+}
+
+.work-card {
+  position: relative;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-card:hover { color: inherit; }
+.work-card:focus-visible { outline: 2px solid #4055b3; outline-offset: 6px; }
+.work-card:focus-visible::after {
+  content: "View details";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: #fef3f3;
+  color: #414141;
+  font-size: .8rem;
+}
+
+.work-thumbnail img { display: block; width: 100%; height: auto; }
+.work-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.work-year { flex-shrink: 0; }
+
+@media (min-width: 768px) {
+  .work-page .page-frame { padding-inline: 3rem; }
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 hr {
@@ -115,6 +187,7 @@ hr {
 /* }  */
 
 nav,
+.work-page .page-frame,
 .hero-desktop {
   max-width: 1200px;
 }
