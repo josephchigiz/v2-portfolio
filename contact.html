@@ -1,57 +1,416 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Joseph Ochego writes, designs and develops.">
-<title>Contact · Joseph Ochego</title>
-<link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="vendor/fonts.css">
-<link rel="stylesheet" href="css/atelier.css">
-<script src="vendor/gsap.js" defer></script>
-<script src="vendor/scroll-trigger.js" defer></script>
-<script src="vendor/lenis.js" defer></script>
-<script src="scripts/atelier.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script><script src="scripts/contact.js" defer></script>
-</head>
-<body>
-<svg class="grain" width="100%" height="100%" aria-hidden="true"><defs>
-  <pattern id="grain" width="320" height="320" patternUnits="userSpaceOnUse">
-    <filter id="grain-filter"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/></filter>
-    <rect width="320" height="320" filter="url(#grain-filter)"/>
-  </pattern>
-  <pattern id="weave" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-    <path d="M0 0v9M0 0h9" fill="none" stroke="currentColor" stroke-opacity=".06"/>
-  </pattern>
-  <filter id="splat-blur" x="-70%" y="-100%" width="240%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
-</defs><rect width="100%" height="100%" fill="url(#grain)"/></svg>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Contact - Joseph ochego</title>
+		<link rel="shortcut icon" type="image/png" href="assets/profile1.png"/>
+		<link rel="stylesheet" href="css/styles.css" />
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+			crossorigin="anonymous"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Handlee&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+		/>
+	</head>
+	<body style="background-color: #1c1d20">
+    <style>
+    .cursor {
+  width: 35px;
+  height: 35px;
+  background-color: rgba(221, 226, 255, 0.8);
+  border-radius: 50%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    width 0.3s ease,
+    height 0.3s ease-out;
+}
 
-<a class="skip mono" href="#main-content">Skip to content</a>
+.inner {
+  width: 0px;
+  height: 0px;
+  background-color: rgba(40, 41, 45, 0.7);
+  border-radius: 50%;
+  position: absolute;
+  pointer-events: none;
+  transition:
+    width 0.3s ease,
+    height 0.3s ease-out;
+}
+    </style>
+<div class="cursor" id="cursor">
+      <div class="inner" id="inner">
+      </div>
+    </div>
+		<header>
+			<nav
+				class="navbar navbar-expand-md px-md-5 pt-lg-4 px-3 pt-3 mx-lg-auto"
+			>
+				<div class="container-fluid">
+					<div class="logo-custom fs-5" href="index.html">
+						<a
+							class="link-underline link-underline-opacity-0 logo-custom text-white"
+							href="index.html"
+							><img class="logo-img" src="assets/light-theJoernal.svg" width="90" alt=""></a
+						>
+					</div>
+					<button
+						class="navbar-toggler border-0"
+						type="button"
+						data-bs-toggle="offcanvas"
+						data-bs-target="#offcanvasNavbar"
+						aria-controls="offcanvasNavbar"
+						aria-label="Toggle navigation"
+					>
+						<span class="ham-menu" style="cursor: none;">.Menu</span>
+					</button>
+				</div>
+				<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+					<div class="navbar-nav ps-4">
+						<a class="nav-link text-white-50" aria-current="page" href="index.html"
+							>Home</a
+						> 
+						<a class="nav-link px-lg-3 text-white-50" href="work.html">Work</a>
+						<a
+							class="nav-link px-lg-3 text-white-50 "
+							href="https://thejoernal.netlify.app"
+							>Blog</a
+						>
+						<a class="nav-link px-lg-3 text-white-50" href="about.html">About</a>
+						<a class="nav-link px-lg-3 text-white active fw-medium" href="contact.html"
+							>Contact</a
+						>
+					</div>
+				</div>
+				<div
+					class="offcanvas offcanvas-end d-md-none pt-3 vh-100"
+					tabindex="-1"
+					id="offcanvasNavbar"
+					aria-labelledby="offcanvasNavbarLabel"
+				>
+					<div class="offcanvas-header">
+						<button
+							type="button"
+							class="btn-close"
+							data-bs-dismiss="offcanvas"
+							aria-label="Close"
+						></button>
+					</div>
+					<div class="offcanvas-body">
+						<h6
+							style="font-size: 12px;  color: #575555;"
+							class="offcanvas-title"
+							id="offcanvasNavbarLabel"
+						>
+							NAVIGATION
+						</h6>
+						<hr class="header-hr" />
+						<ul
+							class="navbar-nav justify-content-end flex-grow-1 pe-3"
+						>
+							<li class="nav-item">
+								<a
+									class="nav-link "
+									style="font-size: 40px; font-weight: 500 "
+									aria-current="page"
+									href="index.html"
+									>Home</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link "
+									style="font-size: 40px; font-weight: 500 "
+									href="work.html"
+									>Work</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link "
+									style="font-size: 40px; font-weight: 500 "
+									href="https://theJoernal.netlify.app"
+									>Blog</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link "
+									style="font-size: 40px; font-weight: 500 "
+									href="about.html"
+									>About</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link active"
+									style="font-size: 40px; font-weight: 500 "
+									href="contact.html"
+									>Contact</a	
+								>
+							</li>
+						</ul>
+						<hr class="header-hr mb-4" />
+						<h6 style="font-size: 12px; color: #575555;" class="offcanvas-title mt-1 mb-3" > LET'S CONNECT: </h6>
+				<div>
+					
+					<ul
+						class="list-group list-group-horizontal list-unstyled col-12 "
+					>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://github.com/josephchigiz"
+							>
+								<i class="fa fa-github"></i>
+							</a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://www.linkedin.com/in/joseph-ochego/"
+							>
+								<i class="fa fa-linkedin"></i
+							></a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://twitter.com/i_am_ochego"
+							>
+								<i class="fa fa-twitter"> </i
+							></a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://www.instagram.com/joe__graphic/"
+							>
+								<i class="fa fa-instagram"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+				</div>
+			</nav>
+		</header>
 
-<header id="top"><div class="wrap header">
-  <a class="wordmark" href="index.html" aria-label="Joseph Ochego home">OCHEGO<span>.</span></a>
-  <nav class="mono" aria-label="Main navigation"><a href="work.html">Work</a><a href="about.html">About</a><a href="https://thejoernal.netlify.app">Blog</a><a href="contact.html" aria-current=page>Contact</a></nav>
-</div></header>
-<main id="main-content">
-<section id="contact" class="wrap listing contact-page">
-  <h1>LET’S WORK TOGETHER<span>.</span></h1>
-  <div class="contact-grid">
-    <form id="form">
-      <label for="from_name">Your name</label><input id="from_name" name="from_name" autocomplete="name" required>
-      <label for="from_email">Your email</label><input id="from_email" name="from_email" type="email" autocomplete="email" required>
-      <label for="service">What services are you looking for?</label><input id="service" name="service" placeholder="Web development, web design…">
-      <label for="message">Your message</label><textarea id="message" name="message" rows="4" required></textarea>
-      <button id="send_email" class="button mono" type="submit">Send email</button>
-      <p id="form-status" role="status"></p>
-    </form>
-    <aside class="contact-details" data-reveal><h2>CONTACT DETAILS</h2>
-      <a href="mailto:ochegoatwork@gmail.com">ochegoatwork@gmail.com</a><a href="tel:+254729758465">+254 729 758 465</a>
-      <div class="socials"><a href="https://github.com/josephchigiz">GitHub</a><a href="https://www.linkedin.com/in/joseph-ochego/">LinkedIn</a><a href="https://twitter.com/i_am_ochego">X</a><a href="https://www.instagram.com/joe__graphic/">Instagram</a></div>
-    </aside>
-  </div>
-</section>
+		<section id="contact" class=" pt-5">
+			<div class="container">
+				<div class="mt-5 col-11 mx-auto d-md-none">
+					<div class="profile-pic mt-4 align-items-end">
+						<img src="assets/profile.webp" alt="profile pic" style="width: 40px; height: auto;"/>
+						<p class="p-br2 mb-0">"Let's Work</p>
+					</div>
+					<p class="p-br2 ps-2">Together..."</p>
+				</div>
 
-</main>
-<footer><svg class="weave" width="100%" height="100%" aria-hidden="true"><rect width="100%" height="100%" fill="url(#weave)"/></svg><div class="wrap mono"><span>Joseph Ochego</span><div class="socials"><a href="https://github.com/josephchigiz">GitHub</a><a href="https://www.linkedin.com/in/joseph-ochego/">LinkedIn</a><a href="https://twitter.com/i_am_ochego">X</a><a href="https://www.instagram.com/joe__graphic/">Instagram</a></div><a href="#top">Back to top</a></div></footer>
-</body>
+				<div class="mt-5 col-11 col-md-12 mx-auto d-none d-md-flex">
+					<div class="profile-pic mt-4">
+						<!-- <img src="assets/profile.png" alt="" class="" style="width: 40px; height: auto;"/> -->
+						<p class="display-2 text-light mb-0 mb-lg-5 pb-md-5 lets-work-together">"Let's Work Together..."</p>
+					</div>
+				</div>
+				
+        <div class="container row mx-auto">
+          <div class="col-11 col-lg-4 mx-auto my-5 my-lg-0 order-lg-last">
+						<div class="col-md-12 ms-lg-5 fw-medium mb-2 col-6 ps-lg-0" style="font-size: 12px; color: #575555;">CONTACT DETAILS:</div>
+						<div class="col-lg-12">
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="mailto:ochegoatwork@gmail.com" style="font-size: 15px;">ochegoatwork@gmail.com</a></div>
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="tel:+254729758465" style="font-size: 15px;">+254729758465</a></div>
+						</div>
+
+						<div class="d-none d-lg-block col-md-12 ms-lg-5 fw-medium mb-2 mt-4 col-6 ps-lg-0" style="font-size: 12px; color: #575555;">LET'S CONNECT:</div>
+						<div class="col-lg-12 d-none d-lg-flex flex-column">
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://github.com/josephchigiz" style="font-size: 15px;"> <i class="fa fa-github"></i> Github</a></div>
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.linkedin.com/in/joseph-ochego" style="font-size: 15px;"> <i class="fa fa-linkedin"></i> LinkedIn</a></div>
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://x.com/i_am_ochego" style="font-size: 15px;"> <i class="fa fa-twitter"></i> Twitter</a></div>
+							<div class="mb-1  col-7 col-lg-6 ms-lg-5"><a class=" text-light  link-underline link-underline-opacity-0" href="https://www.instagram.com/joe__graphic/?next=/" style="font-size: 15px;"> <i class="fa fa-instagram"></i> Instagram</a></div>
+						</div>
+					</div>
+					<div class="col-11 col-lg-8 mx-auto order-lg-first">
+						<form id="form" class="mb-3 col col-11">
+					    <hr class="mb-0" style="height: 1px; background-color: white; border: none;" />
+							<label
+								class="d-block ms-3 mt-5 form-label text-white"
+								for="from_name"
+								> <span class="" style="color: #575555;">1.</span> What's your name?</label
+							>
+							<input
+								class="d-block ms-3 mt-2 mb-5 border-0 bg-transparent text-light"
+								type="text"
+								name="from_name" id="from_name"
+								value=""
+								placeholder="John Doe *" required
+							/>
+	
+							<hr class="my-0 " style="height: 1px; background-color: white; border: none;"/>
+							<label
+								class="d-block ms-3 mt-5 form-label text-white"
+								for="from_email"
+								><span class="" style="color: #575555;">2.</span>What's your email?</label
+							>
+							<input
+								class="d-block ms-3 mb-5 mt-2 border-0 bg-transparent text-light"
+								type="email"
+								name="from_email"
+                id="from_email"
+								value=""
+								placeholder="example@email.com *" required
+							/>
+	
+							<hr class="my-0" style="height: 1px; background-color: white; border: none;"/>
+							<label
+								class="d-block ms-3 mt-5 form-label text-white"
+								for="service"
+								><span class="" style="color: #575555;">3.</span>What services are you looking for?</label
+							>
+							<input
+								class="d-block ms-3 mt-2 mb-5 border-0 bg-transparent text-light"
+								type="text"
+								name="service" id="service"
+								value=""
+								placeholder="web development, web design... *"
+							/>
+	
+							<hr class="my-0" style="height: 1px; background-color: white; border: none;"/>
+							<label
+								class="ms-3 mt-5 form-label text-white"
+								for="message"
+								><span class="" style="color: #575555;">4.</span>Your Message</label
+							>
+							<textarea
+								class="ps-0 mt-2 form-control ms-3 mb-5 border-0 bg-transparent text-light textarea"
+								name="message" id="message"
+								rows="1"
+								id=""
+								placeholder="Hello Joe, I'd like us to work on..."
+							></textarea>
+						</form>
+					</div>
+				</div>
+
+				<div class="container col-11 d-block mx-auto contact-div mx-md-auto my-5 pb-5 text-white">
+					<hr class="col-11 col-lg-12 mx-auto my-lg-0 py-lg-0" style="background-color: white; border: none; height: 5px; " />
+					<button id="send_email" type="submit" form="form" class="rounded-circle offset-7 offset-md-7 offset-lg-8 fw-medium btn-contact wow animate__animated animate__fadeInLeft"
+					data-wow-duration="2s"
+						>
+							Send it <i class="fa fa-paper-plane"></i>
+						</button>
+				</div>
+			</div>
+
+			<div class="container mb-lg-5 mb-5 mt-5">
+				<div class="col-12 py-5 row d-none">
+					<a
+						class="d-block col-10 mx-auto my-4 my-md-1 pe-md-0 col-md-3 me-md-3 ms-md-5 link-underline link-underline-opacity-0 text-white"
+						href="mailto:ochegoatwork@gmail.com"
+						><button class="btn-email-phone col-12 py-3">
+							ochegoatwork@gmail.com
+						</button></a
+					>
+					<a
+						class="d-block col-10 mx-auto my-md-1 col-md-3 ps-md-0 ms-md-0 link-underline link-underline-opacity-0 text-white"
+						href="tel:+254729758465"
+						><button class="btn-email-phone col-12 py-3">
+							+254729758465
+						</button></a
+					>
+				</div>
+			</div>
+
+			<div
+				class="container row mb-lg-0 pb-lg-5 justify-content-lg-between mx-auto mt-5"
+			>
+				<div class="mb-lg-0 col-12 pt-5 pb-4 col-lg-6 pb-lg-0 d-lg-none">
+					<p
+						class="mb-lg-0 offset-1 text-decoration-underline lets-connect mb-2"
+					>
+						Let’s Connect:
+					</p>
+					<ul
+						class="list-group list-group-horizontal list-unstyled offset-1 text-white mb-lg-0"
+					>
+						<li class="pe-3 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://github.com/josephchigiz"
+								>Github</a
+							>
+						</li>
+						<li class="pe-3 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://www.linkedin.com/in/joseph-ochego/"
+								>LinkedIn</a
+							>
+						</li>
+						<li class="pe-3 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://twitter.com/i_am_ochego"
+								>Twitter</a
+							>
+						</li>
+						<li class="pe-3 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://www.instagram.com/joe__graphic/"
+								>Instagram</a
+							>
+						</li>
+					</ul>
+				</div>
+
+				<hr class="col-11 mx-auto my-2 py-0 d-lg-none" style="background-color: white; border: none; height: 1px;" />
+
+				<div class="row footer pt-4 pt-lg-5 mt-lg-5 col-lg-12 mb-lg-0">
+					<p class="col col-7 text-white offset-1 offset-lg-0 col-lg-10 mb-lg-0">
+						&copy; 2024 V2 OCHEGO
+					</p>
+					<a
+						href="#"
+						class="mb-lg-0 col col-4 col-lg-2 link-underline link-underline-opacity-0 fw-bold"
+						><p class="text-info fs-6 ps-5 mb-lg-0">&uarr; up</p></a
+					>
+				</div>
+			</div>
+		</section>
+		<script src="scripts/app.js"></script>
+		<script type="text/javascript"
+                src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
+            </script>
+
+            <script type="text/javascript">
+                emailjs.init('aI7QUWYpkLZMaCxeG')
+            </script>
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+			crossorigin="anonymous"
+		></script>
+	</body>
 </html>
