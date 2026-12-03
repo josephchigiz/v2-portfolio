@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Selected work - Joseph Ochego</title>
+		<link rel="shortcut icon" type="image/png" href="assets/profile1.png"/>
+		<link rel="stylesheet" href="css/styles.css" />
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+			crossorigin="anonymous"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Handlee&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+		/>
+
+		<style>
+			header {
+				background-image: url(assets/bg2-mobile.png);
+				background-position: center;
+				background-repeat: repeat;
+				background-size: auto;
+				/* height: 100vh; */
+			}
+
+			@media (min-width: 770px) {
+				header {
+					background-image: url(assets/bg2-desktop.png);
+					height: auto;
+				}
+				.contact {
+					display: flex;
+					flex-direction: column;
+					justify-content: flex-end;
+				}
+			}
+		</style>
+	</head>
+	<body>
+<div class="cursor" id="cursor">
+      <div class="inner" id="inner">
+      </div>
+    </div>
+		<header>
+			<nav
+				class="navbar navbar-expand-md px-md-5 pt-lg-4 px-3 pt-3 mx-lg-auto"
+			>
+				<div class="container-fluid">
+					<div class="logo-custom fs-5" href="index.html">
+						<a
+							class="link-underline link-underline-opacity-0 logo-custom text-black"
+							href="index.html"
+							><img class="logo-img" src="assets/dark-theJoernal.svg" width="90" alt=""></a
+						>
+					</div>
+					<button
+						class="navbar-toggler border-0"
+						type="button"
+						data-bs-toggle="offcanvas"
+						data-bs-target="#offcanvasNavbar"
+						aria-controls="offcanvasNavbar"
+						aria-label="Toggle navigation"
+					>
+						<span class="ham-menu" style="cursor: none;">.Menu</span>
+					</button>
+				</div>
+				<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+					<div class="navbar-nav ps-4">
+						<a class="nav-link" aria-current="page" href="index.html"
+							>Home</a
+						>
+						<a class="nav-link active fw-medium px-lg-3" href="work.html">Work</a>
+						<a
+							class="nav-link px-lg-3"
+							href="https://thejoernal.netlify.app"
+							>Blog</a
+						>
+						<a class="nav-link px-lg-3" href="about.html">About</a>
+						<a class="nav-link px-lg-3" href="contact.html"
+							>Contact</a
+						>
+					</div>
+				</div>
+				<div
+					class="offcanvas offcanvas-end d-md-none pt-3 vh-100"
+					tabindex="-1"
+					id="offcanvasNavbar"
+					aria-labelledby="offcanvasNavbarLabel"
+				>
+					<div class="offcanvas-header">
+						<button
+							type="button"
+							class="btn-close"
+							data-bs-dismiss="offcanvas"
+							aria-label="Close"
+						></button>
+					</div>
+					<div class="offcanvas-body">
+						<h6
+							style="font-size: 12px;  color: #575555;"
+							class="offcanvas-title"
+							id="offcanvasNavbarLabel"
+						>
+							NAVIGATION
+						</h6>
+						<hr class="header-hr" />
+						<ul
+							class="navbar-nav justify-content-end flex-grow-1 pe-3"
+						>
+							<li class="nav-item">
+								<a
+									class="nav-link "
+									style="font-size: 40px; font-weight: 500 "
+									aria-current="page"
+									href="index.html"
+									>Home</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link active"
+									style="font-size: 40px; font-weight: 500 "
+									href="work.html"
+									>Work</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link"
+									style="font-size: 40px; font-weight: 500 "
+									href="https://theJoernal.netlify.app"
+									>Blog</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link"
+									style="font-size: 40px; font-weight: 500 "
+									href="about.html"
+									>About</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link"
+									style="font-size: 40px; font-weight: 500 "
+									href="contact.html"
+									>Contact</a
+								>
+							</li>
+						</ul>
+						<hr class="header-hr mb-4" />
+						<h6
+							style="font-size: 12px; color: #575555;"
+							class="offcanvas-title mt-1 mb-3"
+							/*id="offcanvasNavbarLabel"*/
+						>
+							LET'S CONNECT:
+						</h6>
+				<div class=" ">
+
+					<ul
+						class="list-group list-group-horizontal list-unstyled col-12 "
+					>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://github.com/josephchigiz"
+							>
+								<i class="fa fa-github"></i>
+							</a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://www.linkedin.com/in/joseph-ochego/"
+							>
+								<i class="fa fa-linkedin"></i
+							></a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://twitter.com/i_am_ochego"
+							>
+								<i class="fa fa-twitter"> </i
+							></a>
+						</li>
+						<li class="col-2 fs-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0"
+								href="https://www.instagram.com/joe__graphic/"
+							>
+								<i class="fa fa-instagram"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+				</div>
+			</nav>
+		</header>
+
+		<main class="container px-4 py-5">
+			<a href="work.html#work">Back to work</a>
+			<h1 class="display-3 fw-medium mt-4 mb-5">Selected work</h1>
+			<section class="mb-5" id="black-friday">
+				<h2 class="p1-projects">Black Friday</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Retail Campaign &amp; Illustration · 2026</p>
+				<p>A Black Friday campaign for the Close the Gap computer shop, featuring posters for the Microsoft Surface Pro and iPhone SE.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/black-friday-1.webp"><img class="img-fluid" src="assets/selected-work/black-friday-1.webp" width="1280" height="1280" alt="Black Friday 2026 poster: Microsoft Surface Pro" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Black Friday 2026 poster: Microsoft Surface Pro</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/black-friday-2.webp"><img class="img-fluid" src="assets/selected-work/black-friday-2.webp" width="1280" height="1280" alt="Black Friday 2026 poster: iPhone SE" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Black Friday 2026 poster: iPhone SE</figcaption>
+					</figure>
+				</div>
+			</section>
+			<section class="mb-5" id="kbcci-agribiz-expo">
+				<h2 class="p1-projects">KBCCI at Kenya Agribiz Expo</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Event Graphics &amp; Merchandise · 2026</p>
+				<p>Booth invitations, an expo dinner graphic, and branded team shirts for KBCCI at the Kenya Agribiz Expo.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kbcci-agribiz-expo-1.webp"><img class="img-fluid" src="assets/selected-work/kbcci-agribiz-expo-1.webp" width="1156" height="651" alt="Two KBCCI team members in branded tees" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Two KBCCI team members in branded tees</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kbcci-agribiz-expo-2.webp"><img class="img-fluid" src="assets/selected-work/kbcci-agribiz-expo-2.webp" width="1024" height="1280" alt="Booth invite · “Pull up, let’s talk”" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Booth invite · “Pull up, let’s talk”</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kbcci-agribiz-expo-3.webp"><img class="img-fluid" src="assets/selected-work/kbcci-agribiz-expo-3.webp" width="1120" height="1400" alt="Expo dinner post" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Expo dinner post</figcaption>
+					</figure>
+				</div>
+			</section>
+			<section class="mb-5" id="kiumbe-kipya">
+				<h2 class="p1-projects">Kiumbe Kipya Live Recording</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Event Campaign Design · 2026</p>
+				<p>Launch concept and final poster for Carolbeck Jebet’s live recording at Nyali Baptist in Mombasa.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kiumbe-kipya-1.webp"><img class="img-fluid" src="assets/selected-work/kiumbe-kipya-1.webp" width="1400" height="1400" alt="Final poster, with event and partner details" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Final poster, with event and partner details</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kiumbe-kipya-2.webp"><img class="img-fluid" src="assets/selected-work/kiumbe-kipya-2.webp" width="1400" height="1400" alt="Launch concept" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Launch concept</figcaption>
+					</figure>
+				</div>
+			</section>
+			<section class="mb-5" id="kickstart-annual-report">
+				<h2 class="p1-projects">Kickstart Annual Report</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Editorial Design · 2025</p>
+				<p>A 13-page A4 annual report for Kickstart Foundation Uganda, covering its activities, impact, and finances.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kickstart-annual-report-1.webp"><img class="img-fluid" src="assets/selected-work/kickstart-annual-report-1.webp" width="911" height="1287" alt="Annual report 2025 cover" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Annual report 2025 cover</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kickstart-annual-report-2.webp"><img class="img-fluid" src="assets/selected-work/kickstart-annual-report-2.webp" width="911" height="1287" alt="2025 activities" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">2025 activities</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/kickstart-annual-report-3.webp"><img class="img-fluid" src="assets/selected-work/kickstart-annual-report-3.webp" width="911" height="1287" alt="2025 impact" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">2025 impact</figcaption>
+					</figure>
+				</div>
+			</section>
+			<section class="mb-5" id="close-the-gap-murals">
+				<h2 class="p1-projects">Close the Gap Murals</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Environmental Design</p>
+				<p>From digital render to finished murals for a container hub where young people can meet, build ideas, and sell their work.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/close-the-gap-murals-1.webp"><img class="img-fluid" src="assets/selected-work/close-the-gap-murals-1.webp" width="1280" height="576" alt="The finished container hub, front" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">The finished container hub, front</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/close-the-gap-murals-2.webp"><img class="img-fluid" src="assets/selected-work/close-the-gap-murals-2.webp" width="1034" height="1280" alt="Digital render of the container hub murals" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Digital render of the container hub murals</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/close-the-gap-murals-3.webp"><img class="img-fluid" src="assets/selected-work/close-the-gap-murals-3.webp" width="1280" height="576" alt="Mural on the main office wall" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Mural on the main office wall</figcaption>
+					</figure>
+				</div>
+			</section>
+			<section class="mb-5" id="neemani">
+				<h2 class="p1-projects">Neemani / The Human Edge</h2>
+				<hr class="header-hr" />
+				<p class="p2-projects mb-2">Product Design &amp; Case Study</p>
+				<p>A budgeting app co-designed and built with another developer. Joseph presented the project at The Human Edge to discuss collaboration, adaptability, and critical thinking when working with AI.</p>
+				<div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+					<figure class="col mb-0">
+						<a href="assets/selected-work/neemani-1.webp"><img class="img-fluid" src="assets/selected-work/neemani-1.webp" width="1400" height="933" alt="Case study slide: one build, six human skills" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Case study slide: one build, six human skills</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/neemani-2.webp"><img class="img-fluid" src="assets/selected-work/neemani-2.webp" width="1400" height="934" alt="Joseph presenting the case study" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Joseph presenting the case study</figcaption>
+					</figure>
+					<figure class="col mb-0">
+						<a href="assets/selected-work/neemani-3.webp"><img class="img-fluid" src="assets/selected-work/neemani-3.webp" width="1400" height="934" alt="Slide: five phases in one day" loading="lazy" /></a>
+						<figcaption class="p2-projects mt-2">Slide: five phases in one day</figcaption>
+					</figure>
+				</div>
+			</section>
+		</main>
+
+		<section id="contact" class="contact pt-2 pt-lg-5 mt-5 col-12 mx-auto">
+			<div class="container mt-5">
+				<div
+					class="profile-pic mt-4 align-items-center pb-3 col-11 mx-auto d-none d-lg-flex"
+				>
+					<img src="assets/contact-image.png" alt="" class="" />
+					<p class="p-br mb-0 lets-work-together">
+						Let's Work Together
+					</p>
+				</div>
+				<!-- <p class="p-br pb-2 offset-1 lets-work-together">Together</p> -->
+				<div class="container d-lg-none">
+					<div class="profile-pic mt-4 align-items-center pb-3 col-11 mx-auto">
+					  <img src="assets/contact-image.png" alt="" class="" />
+					  <p class="p-br mb-0 lets-work-together">
+						  Let's Work
+					  </p>
+				  </div>
+				  <p class="p-br pb-2 offset-1 lets-work-together">Together</p>
+				</div>
+
+				<div class="container col-11 d-block mx-auto contact-div mx-md-auto">
+					<hr class="col-11 col-lg-12 mx-auto my-lg-0 py-lg-0" style="background-color: white; height: 2px; " />
+					<a
+						href="contact.html"
+						class="link-underline link-underline-opacity-0"
+						><button
+							class="rounded-circle offset-7 offset-md-7 offset-lg-8 fw-medium btn-contact wow animate__animated animate__fadeInLeft"
+							data-wow-duration="2s"
+						>
+							Contact <br />
+							me
+						</button></a
+					>
+				</div>
+			</div>
+
+			<div class="container row col-11 mx-auto mb-md-5 pb-md-4 pt-4 pt-lg-0">
+				<!-- <div class="col-12 pb-3 row mail-n-phone">
+					<a
+						class="d-block col-10 mx-auto pe-md-0 col-md-4 me-md-3 ms-md-5 link-underline link-underline-opacity-0 text-white"
+						href="mailto:ochegoatwork@gmail.com"
+						><button class="btn-email-phone col-12">
+							ochegoatwork@gmail.com
+						</button></a
+					>
+					<a
+						class="d-block col-10 mx-auto col-md-3 ps-md-0 ms-md-0 link-underline link-underline-opacity-0 text-white"
+						href="tel:+9173302851"
+						><button class="btn-email-phone col-12">
+							+91 733-770-2851
+						</button></a
+					>
+				</div> -->
+				<a
+					class="d-block pb-4 pb-lg-0 col-10 mx-auto pe-md-0 col-md-4 me-md-3 ms-md-5 link-underline link-underline-opacity-0 text-white"
+					href="mailto:ochegoatwork@gmail.com"
+					><button class="btn-email-phone col-12">
+						ochegoatwork@gmail.com
+					</button></a
+				>
+				<a
+					class="d-block pb-4 pb-lg-0 col-10 mx-auto col-md-3 ps-md-0 ms-md-0 link-underline link-underline-opacity-0 text-white"
+					href="tel:+254729758465"
+					><button class="btn-email-phone col-12">
+						+254729758465
+					</button></a
+				>
+			</div>
+
+			<div
+				class="container footer-foot row align-items-lg-end mb-lg-0 pb-lg-5 mt-md-5 justify-content-lg-between mx-auto"
+			>
+				<div class="mb-lg-0 col-12 mt-3 mt-lg-0 pt-5 pb-2 col-lg-6 pb-lg-0">
+					<p
+						class="mb-lg-0 offset-1 text-decoration-underline lets-connect mb-2"
+					>
+						Let’s Connect:
+					</p>
+					<ul
+						class="list-group list-group-horizontal list-unstyled offset-1 text-white mb-lg-0"
+					>
+						<li class="pe-3 fs-5 py-1 px-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://github.com/josephchigiz"
+							>
+								<i class="fa fa-github"></i>
+							</a>
+						</li>
+						<li class="pe-3 fs-5 py-1 px-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://www.linkedin.com/in/joseph-ochego/"
+							>
+								<i class="fa fa-linkedin"></i
+							></a>
+						</li>
+						<li class="pe-3 fs-5 py-1 px-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://twitter.com/i_am_ochego"
+							>
+								<i class="fa fa-twitter"> </i
+							></a>
+						</li>
+						<li class="pe-3 fs-5 py-1 px-1 fw-light">
+							<a
+								class="link-underline link-underline-opacity-0 text-white"
+								href="https://www.instagram.com/joe__graphic/"
+							>
+								<i class="fa fa-instagram"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+				<hr class="col-11 mx-auto my-0 py-0 d-lg-none" style="background-color: white; height: 2px; " />
+
+				<div class="row footer pt-4 col-lg-5 mb-lg-0 pb-md-2">
+					<p class="col col-7 text-white offset-1 mb-lg-0">
+						&copy; 2024 OCHEGO SITE
+					</p>
+					<a
+						href="#"
+						class="mb-lg-0 col col-4 link-underline link-underline-opacity-0 fw-bold"
+						><p class="text-info fs-6 ps-5 mb-lg-0 up">
+							&uarr; up
+						</p></a
+					>
+				</div>
+			</div>
+		</section>
+		<script src="scripts/app.js"></script>
+
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+			crossorigin="anonymous"
+		></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+		<script>
+			new WOW().init();
+		</script>
+	</body>
+</html>
