@@ -199,6 +199,7 @@ nav,
 
 .hero-img {
   width: 300px;
+  max-width: 100%;
   height: auto;
 }
 
@@ -718,4 +719,28 @@ a .link-underline-opacity-100-hover {
   .contact-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
   .contact-form { grid-row: 1; grid-column: 1; }
   .contact-info { grid-row: 1; grid-column: 2; }
+}
+
+.home-work-grid {
+  padding-block: 1.5rem 2rem;
+}
+
+.work-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.work-title-arrow {
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 575px) {
+  #about .about-bubble {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
 }

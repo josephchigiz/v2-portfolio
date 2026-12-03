@@ -56,8 +56,8 @@
 	<body>
 
     <div class="cursor" id="cursor">
-      <div class="inner" id="inner">
-      </div>
+      <div class="inner" id="inner"></div>
+      <span class="cursor-tooltip" aria-hidden="true">View details</span>
     </div>
 
 		<!--* Navbar -->
@@ -301,64 +301,33 @@
 			<hr class="mb-md-5 col-11  col-lg-12 mx-auto" />
 			</div>
 
-			<div class="container my-5 col-md-6">
-				<a href="https://apod-sphere.netlify.app/"
-					><div class="container-fluid text-center col col-12 mb-3">
-						<img
-							width="848" height="502"
-							class="col-12 img-fluid wow animate__animated animate__fadeInLeft"
-							src="assets/selected-work/apod-sphere-cover.webp"
-							alt="Open the APOD Sphere project"
-						/></div
-				></a>
-				<p
-					class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInLeft"
-					data-wow-delay="300ms"
-				>
-					APOD Sphere
-				</p>
-				<hr
-					class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInLeft"
-					data-wow-delay="300ms"
-				/>
-				<div
-					class="row d-flex justify-content-evenly wow animate__animated animate__fadeInLeft"
-					data-wow-delay="300ms"
-				>
-					<p class="col col-8 fw-light p2-projects">
-						Interactive Astronomy Picture of the Day
-					</p>
-				</div>
-			</div>
-
-			<div class="container my-5 col-md-6">
-				<a href="selected-work.html#magazine-covers"
-					><div class="container-fluid text-center col col-12 mb-3">
-						<img
-							width="848" height="502"
-							class="col-12 img-fluid wow animate__animated animate__fadeInRight"
-							src="assets/selected-work/magazine-covers-cover.webp"
-							alt="View the magazine covers project"
-						/></div
-				></a>
-				<p
-					class="p1-projects col-11 mx-4 mb-1 wow animate__animated animate__fadeInRight"
-					data-wow-delay="300ms"
-				>
-					Magazine Covers
-				</p>
-				<hr
-					class="col-11 mx-auto mt-1 wow animate__animated animate__fadeInRight"
-					data-wow-delay="300ms"
-				/>
-				<div
-					class="row d-flex justify-content-evenly wow animate__animated animate__fadeInRight"
-					data-wow-delay="300ms"
-				>
-					<p class="col col-8 fw-light p2-projects">
-						Editorial Cover Design
-					</p>
-				</div>
+			<div class="work-grid home-work-grid">
+				<a class="work-card" href="https://apod-sphere.netlify.app/">
+					<div class="work-thumbnail mb-3">
+						<img class="img-fluid wow animate__animated animate__fadeInLeft" src="assets/selected-work/apod-sphere-cover.webp" alt="" width="848" height="502" loading="lazy" />
+					</div>
+					<div class="wow animate__animated animate__fadeInLeft" data-wow-delay="300ms">
+						<div class="work-title-row">
+							<h2 class="p1-projects mb-1">APOD Sphere</h2>
+							<span class="work-title-arrow" aria-hidden="true">&rarr;</span>
+						</div>
+						<hr class="mt-1" />
+						<p class="p2-projects mb-0">Interactive Astronomy Picture of the Day</p>
+					</div>
+				</a>
+				<a class="work-card" href="selected-work.html#magazine-covers">
+					<div class="work-thumbnail mb-3">
+						<img class="img-fluid wow animate__animated animate__fadeInRight" src="assets/selected-work/magazine-covers-cover.webp" alt="" width="848" height="502" loading="lazy" />
+					</div>
+					<div class="wow animate__animated animate__fadeInRight" data-wow-delay="300ms">
+						<div class="work-title-row">
+							<h2 class="p1-projects mb-1">Magazine Covers</h2>
+							<span class="work-title-arrow" aria-hidden="true">&rarr;</span>
+						</div>
+						<hr class="mt-1" />
+						<p class="p2-projects mb-0">Editorial Cover Design</p>
+					</div>
+				</a>
 			</div>
 
 			<div class="col-12 text-center d-md-none">
